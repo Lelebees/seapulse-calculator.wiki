@@ -58,4 +58,4 @@ Don't forget to take the useful data out of output.txt!
 
 ## How do I download the app?
 
-I include a zipped folder with the app-jar in every release. Downloading and unzipping this folder will "install" the application on your computer.
+I include a zipped folder with the app-jar in every [release](https://github.com/Lelebees/seapulse-calculator/releases). Downloading and unzipping this folder will "install" the application on your computer.

@@ -42,9 +42,9 @@ There are a lot of reasons why this could be. I'll handle the most common ones h
 	
 	Now is the time to panick, at least, for me. There is a good chance i did something wrong, so *please*, open an [issue](https://github.com/Lelebees/seapulse-calculator/issues/new?assignees=&labels=bug&template=bug_report.md&title=) (if it doesn't exist already) and provide the following information:
 	- Operating System
-	- Error message
+	- Error message / log file
 	- A description of what happened.
-	You can get your hands on an error message by running the application through a console
+	You can get your hands on an error message by running the application through a console or uploading the log file.
 	
 
 

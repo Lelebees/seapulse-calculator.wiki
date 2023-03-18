@@ -35,7 +35,10 @@ There are a lot of reasons why this could be. I'll handle the most common ones h
 2. Ingredients.json is missing or damaged
 		
 	Ensure that a copy of [Ingredients.json](https://github.com/Lelebees/seapulse-calculator/blob/master/data/Ingredients.json) is located in a data folder on the same level as the application, and is named `Ingredients.json`
-3. I have a different issue.
+3. There is no `logs` folder
+
+    For some reason, It doesn't make itself. Ensure there is a `logs` folder and the application should start up gracefully. 
+4. I have a different issue.
 	
 	Now is the time to panick, at least, for me. There is a good chance i did something wrong, so *please*, open an [issue](https://github.com/Lelebees/seapulse-calculator/issues/new?assignees=&labels=bug&template=bug_report.md&title=) (if it doesn't exist already) and provide the following information:
 	- Operating System

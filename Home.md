@@ -8,6 +8,7 @@ The parameters are:
 
 - The amount of ingredients per recipe
 - The minimal combined value of those ingredients
+- The maximal combined value of those ingredients
 - Which ingredients to exclude (blacklist)
 - Which ingredients to include
 - Which ingredients are always in the recipe (whitelist)
@@ -54,3 +55,7 @@ There are a few inputs that can brick the program. In this case, the program wil
 
 Then you should close and reopen the application, or, if possible, run a new (and different) calculation.
 Don't forget to take the useful data out of output.txt!
+
+## How do I download the app?
+
+I include a zipped folder with the app-jar in every release. Downloading and unzipping this folder will "install" the application on your computer.

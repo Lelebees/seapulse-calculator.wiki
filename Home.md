@@ -50,7 +50,7 @@ There are a lot of reasons why this could be. I'll handle the most common ones h
 
 There are a few inputs that can brick the program. In this case, the program will never leave the preparatory stage, or instantly end the process without updating the progress bar. Generally, if you see it swishing back and forth like this:
 
-![image](https://user-images.githubusercontent.com/42876663/226097816-69219766-0d39-46b8-873b-98e004a3c029.png)
+![loading bar that is bouncing from side to side](https://user-images.githubusercontent.com/42876663/226097816-69219766-0d39-46b8-873b-98e004a3c029.png)
 
 Then you should close and reopen the application, or, if possible, run a new (and different) calculation.
 Don't forget to take the useful data out of output.txt!

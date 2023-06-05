@@ -49,7 +49,7 @@ There are a lot of reasons why this could be. I'll handle the most common ones h
 	
 ## Why is it taking so long?
 
-There are a few inputs that can brick the program. In this case, the program will never leave the preparatory stage, or instantly end the process without updating the progress bar. Generally, if you see it swishing back and forth like this:
+Sometimes, the program refuses to start the calculation. I have no idea why. Generally, if you see the progress bar swishing back and forth like this:
 
 ![loading bar that is bouncing from side to side](https://user-images.githubusercontent.com/42876663/226097816-69219766-0d39-46b8-873b-98e004a3c029.png)
 
